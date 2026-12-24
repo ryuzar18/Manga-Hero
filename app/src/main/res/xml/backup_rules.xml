@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manga Hero backup policy (changed from Manga Shelf): small user data IS backed up —
+  preferences (reading progress, history, categories, source-folder registry) and all
+  metadata files (library summary + index). CBZ payload stores are excluded: under the
+  reference-in-place model the user's own folders hold the sources, and single-file
+  import copies keep their originals with the user too.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <include domain="file" path="." />
+    <include domain="database" path="." />
+    <exclude domain="file" path="manga-library/" />
+    <exclude domain="file" path="manga-recycle-bin-v1/" />
+    <exclude domain="file" path="manga-library-undo-v1/" />
+</full-backup-content>

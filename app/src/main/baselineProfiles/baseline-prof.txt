@@ -1,0 +1,21 @@
+# Manga Hero baseline profile (hand-authored, AGP compiles this into
+# assets/dexopt/baseline.prof at build time). Hot paths: app startup,
+# library load, and the reader — the screens every session touches first.
+Lcom/ishar/mangahero/MangaHeroApplication;
+Lcom/ishar/mangahero/MainActivity;
+Lcom/ishar/mangahero/ui/MangaHeroAppKt;
+Lcom/ishar/mangahero/ui/AdaptiveReaderScreenKt;
+Lcom/ishar/mangahero/ui/ExternalReaderDisplay;
+Lcom/ishar/mangahero/data/MangaRepository;
+Lcom/ishar/mangahero/data/LocalUserFeatures;
+Lcom/ishar/mangahero/data/LibrarySummaryCache;
+Lcom/ishar/mangahero/data/ComicArchiveImporter;
+Lcom/ishar/mangahero/data/MangaLibrary;
+# 1.10.0: extended by hand (no managed-device generation offline):
+# Home rail, detail, reader appearance, Coil cover path, external display.
+Lcom/ishar/mangahero/ui/CoverImageKt;
+Lcom/ishar/mangahero/ui/MotionKt;
+Lcom/ishar/mangahero/data/ReaderEnhancementsKt;
+Lcom/ishar/mangahero/data/ReflowPageDecoderKt;
+Lcom/ishar/mangahero/data/AdaptivePageLayoutKt;
+Lcom/ishar/mangahero/ui/ExternalPageLayoutKt;
